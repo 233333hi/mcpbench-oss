@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpbench-oss"
+version = "1.0.0"
+description = "Zero-dependency offline stdio MCP server compliance, JSON-Schema hygiene, fuzz-resilience and latency CI CLI (MIT Core)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mcpbench-oss = "mcpbench_oss.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcpbench_oss*"]
