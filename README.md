@@ -1,5 +1,7 @@
 # MCPBench OSS v1.0.0: Offline Stdio MCP Server Compliance, Fuzz & Latency CLI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-233333hi-mcpbench-oss-03000491/badge.svg)](https://www.tensorblock.co/mcp/servers/github-233333hi-mcpbench-oss-03000491)
+
 ![MCPBench Banner](docs/assets/mcpbench-github-og-1280x640.png)
 
 **Validate any stdio JSON-RPC 2.0 MCP server in CI before shipping — zero external packages, zero API calls, and zero orphan child processes.**
